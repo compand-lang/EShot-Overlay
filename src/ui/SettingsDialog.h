@@ -183,8 +183,12 @@ private:
     QKeySequenceEdit *m_gifCaptureHotkeyEdit = nullptr;
     QKeySequenceEdit *m_videoCaptureHotkeyEdit = nullptr;
     QKeySequenceEdit *m_windowCaptureHotkeyEdit = nullptr;
+<<<<<<< ours
+    QKeySequenceEdit *m_translatorHotkeyEdit = nullptr;
+=======
     QKeySequenceEdit *m_screenCaptureHotkeyEdit = nullptr;
     QKeySequenceEdit *m_lastRegionHotkeyEdit = nullptr;
+>>>>>>> theirs
     QMap<QString, QKeySequenceEdit*> m_overlayHotkeyEdits;
     // Global hotkeys cross-checked for duplicates (HotkeyManager ids).
     struct GlobalHotkeyField {
@@ -229,6 +233,18 @@ private:
 
     // Language
     QComboBox *m_langCombo = nullptr;
+
+    // Translation (screen OCR overlay)
+    QComboBox *m_translationProviderCombo = nullptr;
+    QComboBox *m_translationTargetCombo = nullptr;
+    QLineEdit *m_translationDeepLKeyEdit = nullptr;
+    QLineEdit *m_translationLibreUrlEdit = nullptr;
+    QLineEdit *m_translationLibreKeyEdit = nullptr;
+    QLineEdit *m_translationCustomUrlEdit = nullptr;
+    QLineEdit *m_translationCustomKeyEdit = nullptr;
+
+private slots:
+    void onTranslationProviderChanged();
 };
 
 #endif
